@@ -7,7 +7,7 @@ name: Fork Sync
 #   注意：Actions 网页上的运行时间戳一律按 UTC 显示、无法更改；看北京时间请以步骤日志与运行摘要为准。
 on:
   schedule:
-    - cron: "0 22 * * *"
+    - cron: "17 22 * * *"
   workflow_dispatch:
 
 permissions:
